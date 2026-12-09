@@ -5,14 +5,14 @@ const base = currentLanguage === "es" ? "" : `/${currentLanguage}`;
 ---
 
 <section
-  class="text-center"
+  class="text-center sm:text-start grid sm:grid-cols-2 gap-4 sm:gap-8 items-start justify-center bg-[#F5F5F5] p-4 sm:p-10"
   data-aos="fade-up"
   data-aos-duration="1000"
   data-aos-anchor-placement="top-bottom"
 >
-  <div class="max-w-[1080px] mx-auto flex flex-col gap-y-4 py-10">
+  <div class="max-w-[1080px] mx-auto flex flex-col gap-y-4 sm:py-10">
     <p
-      class="uppercase font-aton-regular text-[30px] sm:text-[90px] text-[#003366]"
+      class="uppercase font-aton-regular text-[25px] sm:text-[60px] text-[#3333FF]"
       data-aos="zoom-in"
       data-aos-duration="900"
       data-aos-delay="120"
@@ -20,7 +20,7 @@ const base = currentLanguage === "es" ? "" : `/${currentLanguage}`;
       {t("energynight.date")}
     </p>
     <span
-      class="font-montserrat-italic text-[20px] sm:text-[40px] uppercase"
+      class="font-montserrat-italic text-[20px] sm:text-[60px] uppercase"
       data-aos="fade-up"
       data-aos-duration="900"
       data-aos-delay="220"
@@ -36,6 +36,13 @@ const base = currentLanguage === "es" ? "" : `/${currentLanguage}`;
       {t("energynight.description")}
     </p>
   </div>
+  <div class="max-w-[1080px] mx-auto flex flex-col gap-y-4 sm:py-10">
+    <img
+      src="/img/energyNigth_2027/RE+_México_Energy_Night_Lounge.webp"
+      alt=""
+      class="w-full h-auto"
+    />
+  </div>
 </section>
 <style>
   @font-face {
@@ -47,8 +54,7 @@ const base = currentLanguage === "es" ? "" : `/${currentLanguage}`;
 
   @font-face {
     font-family: "Montserrat Italic";
-    src: url("/fonts/Montserrat-Italic-VariableFont_wght.ttf")
-      format("woff2");
+    src: url("/fonts/Montserrat-Italic-VariableFont_wght.ttf") format("woff2");
     font-weight: normal;
     font-style: normal;
   }

@@ -1,7 +1,25 @@
 ---
 import { t } from "i18next";
+import { MarqueeLogo } from "./MarqueeLogo.jsx";
 
-const marqueeItems = Array.from({ length: 10 });
+
+const marqueeItems = [
+  {
+    id: 1,
+    image: "/img/energyNigth_2027/energy_night_logo_v2.webp",
+    alt: "energy night 2027",
+  },
+  {
+    id: 2,
+    image: "/img/energyNigth_2027/energy_night_logo_v2.webp",
+    alt: "energy night 2027",
+  },
+  {
+    id: 3,
+    image: "/img/energyNigth_2027/energy_night_logo_v2.webp",
+    alt: "energy night 2027",
+  },
+];
 ---
 
 <section>
@@ -36,28 +54,7 @@ const marqueeItems = Array.from({ length: 10 });
     </div>
   </div>
 </section>
-<section
-  class="overflow-hidden bg-[#3333ff] py-4 sm:py-5 lg:py-6"
-  aria-label="Energy Night"
->
-  <div class="energy-night-marquee" aria-hidden="true">
-    <div class="energy-night-marquee__track">
-      {[...marqueeItems, ...marqueeItems].map(() => (
-        <div class="flex shrink-0 items-center justify-center">
-          <img
-            src="/img/energyNigth_2027/energy_night_logo_v2.webp"
-            alt="energy night 2027"
-            width="240"
-            height="88"
-            loading="lazy"
-            decoding="async"
-            class="h-auto w-[90px] sm:w-[150px]"
-          />
-        </div>
-      ))}
-    </div>
-  </div>
-</section>
+<MarqueeLogo client:load elements={marqueeItems} />
 <style>
   .energy-night-marquee {
     --gap: clamp(1.25rem, 5vw, 4rem);
@@ -89,9 +86,9 @@ const marqueeItems = Array.from({ length: 10 });
     will-change: transform;
   }
 
-  /* .energy-night-marquee:hover .energy-night-marquee__track {
+ .energy-night-marquee:hover .energy-night-marquee__track {
     animation-play-state: paused;
-  } */
+  } 
 
   @keyframes energy-night-marquee {
     from {

@@ -1,5 +1,5 @@
 ---
-const heroImage = "/img/energyNigth_2027/bg_hero_energy_night.webp";
+const heroImage = "/img/energyNigth_2027/key_visual_energy_night_v2.webp";
 const logoImage = "/img/energyNigth_2027/energy_nightlogo.webp";
 
 import i18next, { t } from "i18next";
@@ -8,51 +8,18 @@ const base = currentLanguage === "es" ? "" : `/${currentLanguage}`;
 ---
 
 <section
-  class="relative isolate h-auto w-full overflow-hidden bg-[#031833] sm:min-h-[500px] lg:min-h-[620px] py-4"
+  class="h-auto w-full overflow-hidden"
 >
   <!-- Imagen de fondo -->
   <img
     src={heroImage}
-    alt=""
+    alt="energy night 2027"
     aria-hidden="true"
     loading="eager"
     fetchpriority="high"
     decoding="async"
-    width="6972"
-    height="3278"
-    class="absolute inset-0 h-full w-full object-cover object-[62%_center] sm:object-[58%_center] md:object-[55%_center] lg:object-center"
+    class="h-full w-full object-cover object-center"
   />
-
-  <!-- Capa para mejorar el contraste -->
-  <div
-    class="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#031833]/20 via-transparent to-[#031833]/30"
-    aria-hidden="true"
-  >
-  </div>
-
-  <!-- Contenido -->
-  <div
-    class="relative z-10 mx-auto flex h-auto w-full max-w-7xl items-center justify-center px-5 sm:py-12 sm:min-h-[500px] sm:px-8 lg:min-h-[520px] lg:px-10 xl:px-12"
-  >
-    <div
-      class="grid w-full grid-cols-1 items-center justify-items-center gap-8 text-center md:grid-cols-1 md:gap-10 md:text-left lg:gap-14"
-      data-aos="zoom-in"
-      data-aos-duration="1000"
-      data-aos-delay="150"
-    >
-      <img
-        src={logoImage}
-        alt="Energy Night 2027"
-        loading="eager"
-        decoding="async"
-        class="h-auto w-full max-w-[200px] object-contain sm:max-w-[360px] md:max-w-[440px] lg:max-w-[520px]"
-      />
-      <!-- <div class="w-full max-w-[500px] bg-black/10 p-4 backdrop-blur-sm sm:p-5 md:justify-self-start flex flex-col gap-y-4">
-        <p class="font-aton-regular whitespace-nowrap text-[clamp(2rem,11vw,5rem)] leading-none tracking-[.05em] text-white sm:tracking-[.08em] md:text-[clamp(3rem,6vw,5rem)] md:tracking-[.10em]">20.04.2027</p>
-        <span class="font-montserrat-italic block text-[clamp(1.05rem,5vw,2.5rem)] font-black uppercase leading-tight tracking-[.04em] text-white sm:tracking-[.07em] md:text-[clamp(1.35rem,3vw,2.25rem)] md:tracking-[.10em]">{t("energynight.place")}</span>
-      </div> -->
-    </div>
-  </div>
 </section>
 <style>
   @font-face {
