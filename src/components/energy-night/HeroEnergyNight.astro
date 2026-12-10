@@ -1,5 +1,6 @@
 ---
-const heroImage = "/img/energyNigth_2027/key_visual_energy_night_v2.webp";
+const heroImagePropuesta = "/img/energyNigth_2027/key_visual_energy_night_v2.webp";
+const heroImage = "/img/energyNigth_2027/galeria_06.webp";
 const logoImage = "/img/energyNigth_2027/energy_nightlogo.webp";
 
 import i18next, { t } from "i18next";
@@ -8,17 +9,23 @@ const base = currentLanguage === "es" ? "" : `/${currentLanguage}`;
 ---
 
 <section
-  class="h-auto w-full overflow-hidden"
+  class="relative grid min-h-[clamp(20rem,50vw,44rem)] w-full place-items-center overflow-hidden bg-black px-6 py-8"
 >
-  <!-- Imagen de fondo -->
   <img
     src={heroImage}
-    alt="energy night 2027"
-    aria-hidden="true"
+    alt=""
     loading="eager"
     fetchpriority="high"
     decoding="async"
-    class="h-full w-full object-cover object-center"
+    class="absolute inset-0 h-full w-full object-cover object-center"
+  />
+  <div class="absolute inset-0 bg-black/40" aria-hidden="true"></div>
+  <img
+    src={logoImage}
+    alt="Energy Night"
+    width="1709"
+    height="1267"
+    class="relative h-auto w-[clamp(14rem,44vw,34rem)] max-w-full"
   />
 </section>
 <style>
